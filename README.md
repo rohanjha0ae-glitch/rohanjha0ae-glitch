@@ -1,6 +1,8 @@
-# Hi there, I'm Rohan! 👋
+# Hi there, I'm Rohan! 👋 
 
 ### ⚡ "Securing the stack from the kernel to the cloud."
+
+![Robot Moving Boxes](./robot-boxes.svg)
 
 I am a software developer and cybersecurity enthusiast focused on low-level systems programming, secure code design, and offensive security infrastructure. I love dissecting complex protocols, building secure tools, and understanding exactly how things break.
 
